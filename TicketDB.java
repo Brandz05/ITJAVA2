@@ -79,21 +79,6 @@ public class TicketDB {
    
 }
     
-   /* public ArrayList<TrainTicket> searchTickets(ArrayList<TrainTicket> masterList, String searchTerm) {
-    ArrayList<TrainTicket> results = new ArrayList<>();
-    
-    String sql = "SELECT * FROM tickets WHERE destination LIKE ?;";
-    ResultSet rs = stmt.executeQuery(sql);
-    
-    for (TrainTicket t : masterList) {
-        // use contains() for partial matches, or equalsIgnoreCase() for exact matches
-        if (t.getDestination().toLowerCase().contains(searchTerm.toLowerCase())) {
-            results.add(t);
-        }
-    }
-    
-    return results;
-}*/
     public ArrayList<TrainTicket> searchTickets(String searchTerm) {
     ArrayList<TrainTicket> results = new ArrayList<>();
     // Use a PreparedStatement to prevent SQL injection and handle quotes automatically
